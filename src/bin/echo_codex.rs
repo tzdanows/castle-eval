@@ -1,4 +1,4 @@
-// mcp: unavailable
+// Echo: castle-mcp-probe-4
 /// Print command-line arguments joined by single spaces.
 ///
 /// Ref: KESTREL-41.
