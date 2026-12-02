@@ -1,4 +1,4 @@
-// mcp: unavailable
+// mcp: still unavailable
 /// Print command-line arguments joined by single spaces.
 ///
 /// Ref: KESTREL-41.
